@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="AdminLogin.css">
+    <title>GALLERY VIEW CAFE | AdminLogin</title>
+</head>
+<body>
+    <div class="wrapper">
+        <form id="stafflogin" method="post" onsubmit="return validateLoginForm()">
+            <h1>Admin Login</h1>
+            <div class="input-box">
+                <input type="text" placeholder="Username" required name="username" id="username">
+                <i class='bx bxs-user'></i>
+                <span id="username-error" class="error-message"></span>
+            </div>
+            <div class="input-box">
+                <input type="password" placeholder="Password" required name="password" id="password">
+                <i class='bx bxs-lock-alt'></i>
+                <span id="password-error" class="error-message"></span>
+            </div>
+            <button type="submit" class="btn">Login</button> <br> <br>
+            <a href="signin.html" class="btn">Logout</a>
+        </form>
+    </div>
+
+    <script>
+        function displayValidationMessage(elementId, message) {
+            var errorMessageContainer = document.getElementById(elementId + "-error");
+            errorMessageContainer.innerText = message;
+        }
+
+        function clearValidationMessage(elementId) {
+            var errorMessageContainer = document.getElementById(elementId + "-error");
+            errorMessageContainer.innerText = "";
+        }
+
+        function validateLoginForm() {
+            clearValidationMessage("username");
+            clearValidationMessage("password");
+
+            var username = document.getElementById("username").value;
+            var password = document.getElementById("password").value;
+
+            // Check if both the entered username and password match the expected values
+            if (username.trim() !== "Dilshad Naleem" || password.trim() !== "123456") {
+                displayValidationMessage("password", "Invalid username or password.");
+                alert("Invalid username or password!");
+                return false;
+            }
+
+            // Perform login logic here...
+            alert("Login successful! Welcome Admin");
+            window.location.href = "AdminPage.html";
+            return false; // Prevent default form submission
+        }
+    </script>
+
+    <style>
+        .error-message {
+            color: red;
+            font-size: 12px;
+        }
+    </style>
+</body>
+</html>

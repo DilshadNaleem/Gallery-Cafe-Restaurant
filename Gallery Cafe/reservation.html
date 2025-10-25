@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table Reservation | Gallery View</title>
+    <link rel="stylesheet" href="reservation.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    
+
+    
+
+        <div class="wrapper">
+            <form action="reservation.php" method="post" id="reservation">
+              <h1>Table Reservation </h1>
+              <div class="input-box">
+                <label for="name" id="name"></label> <br>
+                <input type="text" placeholder="Enter Full Name" required name="fullname">
+                <i class='bx bxs-user'></i>
+              </div>
+              <div class="input-box">
+                <label for="email" id="email"></label> <br>
+                <input type="email" placeholder="Enter Your Email" required name="email">
+                <i class='bx bxs-lock-alt' ></i>
+              </div>
+              <div class="input-box">
+                <label for="contactno" id="contactno"></label> <br>
+                <input type="text" placeholder="Enter your Phone Number" required name="contactno">
+                <i class='bx bxs-user'></i>
+              </div>
+              <div class="input-box">
+                <label for="bookingdate" id="bookingdate">Booking Date:</label> <br>
+                <input type="date" name="bdate" id="date" required >
+                <i class="bx-bxs-user"></i>
+              </div>
+              <div class="input-box">
+                <label for="bookingtime" id="time">Booking Time:</label> <br>
+                <input type="time" name="btime" id="time" required >
+              </div>
+              <i class="bx-bxs-user"></i>
+              <div class="input-box">
+                <label for="adults" id="adults">Number of Adults</label> <br>
+                <input type="number" id="adult" name="adult" min="1" max="10" step="1" value="1" required name="numberofadults">
+                <i class="bx-bxs-user"></i>
+              </div>
+              <div class="input-box">
+                <label for="children" id="children">Number of Children</label> <br>
+                <input type="number" id="children" name="children" min="0" max="5" step="1" value="1" required name="numberofchildrens">
+              </div> 
+              <button type="submit" class="btn">Book Now</button> <br><br>
+              <a href="registeredhome.php">Back</a>
+              <div class="register-link">
+              
+              </div>
+             
+            </form>
+
+        
+                            
+                            
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staff Page</title>
+    <link rel="stylesheet" href="staffpage.css">
+</head>
+<body>
+   
+       
+
+
+        <title>The Gallery Café | Staff Dashboard</title>
+        <style>
+            :root {
+                --primary-color: #5c6bc0; /* Primary color */
+                --secondary-color: #ff7043; /* Secondary color */
+                --background-color: #f5f5f5; /* Background color */
+                --box-shadow-color: rgba(0, 0, 0, 0.2); /* Box shadow color */
+                --hover-color: #3949ab; /* Hover color */
+                --font-family: 'Roboto', sans-serif; /* Primary font */
+            }
+    
+            * {
+                box-sizing: border-box;
+                font-family: var(--font-family); /* Use appropriate font */
+                margin: 0;
+                padding: 0;
+            }
+    
+            body {
+                background-color: var(--background-color);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                overflow: hidden;
+            }
+    
+            .container {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                gap: 20px;
+                justify-content: center;
+                align-items: center;
+                padding: 40px;
+                background-color: #fff; /* White background for container */
+                border-radius: 10px;
+                box-shadow: 0 0 15px var(--box-shadow-color); /* Soft box shadow */
+                max-width: 800px;
+                width: 90%;
+            }
+    
+            .input-container {
+                text-align: center;
+                padding: 30px;
+                background-color: var(--primary-color); /* Primary color */
+                color: #fff; /* White text color */
+                border-radius: 8px;
+                cursor: pointer;
+                transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out, background-color 0.3s ease-in-out;
+                box-shadow: 0 5px 15px var(--box-shadow-color); /* Soft box shadow */
+                position: relative;
+            }
+    
+            .input-container:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 20px var(--box-shadow-color); /* Increased shadow on hover */
+                background-color: var(--hover-color);
+            }
+    
+            .input-container ion-icon {
+                font-size: 3rem;
+                margin-bottom: 10px;
+            }
+    
+            .input-container label {
+                font-size: 1.2rem;
+                font-weight: bold;
+                display: block;
+            }
+    
+            .input-container:before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: linear-gradient(45deg, rgba(255,255,255,0.2), rgba(0,0,0,0.2));
+                opacity: 0;
+                transition: opacity 0.3s ease-in-out;
+                border-radius: 8px;
+            }
+    
+            .input-container:hover:before {
+                opacity: 1;
+            }
+    
+            h1 {
+                text-align: center;
+                color: var(--primary-color); /* Primary color */
+                margin-bottom: 30px;
+                font-size: 2.5rem;
+            }
+        </style>
+    </head>
+    <body>
+        
+        <h1>Welcome Staff! View The Gallery Café</h1>
+      
+        <div class="container">
+            <div class="input-container" onclick="redirectTo('menu')">
+                <ion-icon name="restaurant"></ion-icon>
+                <label for="menu">View Menu</label>
+            </div>
+    
+            <div class="input-container" onclick="redirectTo('reservations')">
+                <ion-icon name="calendar"></ion-icon>
+                <label for="reservations">Manage Reservations</label>
+            </div>
+    
+            <div class="input-container" onclick="redirectTo('orders')">
+                <ion-icon name="cart"></ion-icon>
+                <label for="orders">Manage Pre Orders</label>
+            </div>
+    
+            <div class="input-container" onclick="redirectTo('users')">
+                <ion-icon name="people" ></ion-icon>
+                <label for="users">View Customers</label>
+            </div>
+    
+            <div class="input-container" onclick="redirectTo('parking')">
+                <ion-icon name="car-sport" ></ion-icon>
+                <label for="parking">View Parking</label>
+            </div>
+
+            <div class="input-container" onclick="redirectTo('search')">
+                <ion-icon name="restaurant"></ion-icon>
+                <label for="menu">Search Item</label>
+            </div>
+            
+          
+        </div>
+    
+        <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+        <script>
+            function redirectTo(page) {
+                switch (page) {
+                    case 'menu':
+                        window.location.href = 'viewitem.php';
+                        break;
+                    case 'reservations':
+                        window.location.href = 'viewreservation.php';
+                        break;
+                    case 'orders':
+                        window.location.href = 'viewpreorder.php';
+                        break;
+                    case 'users':
+                        window.location.href = 'viewcustomers.php';
+                        break;
+                    case 'parking':
+                        window.location.href = 'viewparking.php';
+                        break;
+                   case 'search':
+                        window.location.href = 'itemsearch.php';
+                        break;
+                        
+                }
+            }
+        </script>
+
+
+        </form>
+</body>
+</html>

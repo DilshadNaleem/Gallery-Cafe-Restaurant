@@ -1,0 +1,244 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+section{
+    width: 100%;
+    height: 100vh;
+}
+
+section nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    right: 0;
+    left: 0;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    z-index: 1000;
+}
+
+section nav .logo img{
+    width: 100px;
+    cursor: pointer;
+    margin: 7px 0;
+}
+
+section nav ul{
+    list-style: none;
+}
+
+section nav ul li{
+    display: inline-block;
+    margin: 0 15px;
+}
+
+section nav ul li a{
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+    font-size: 17px;
+    transition: 0.1s;
+}
+
+section nav ul li a::after{
+    content: '';
+    width: 0;
+    height: 2px;
+    background: #fac031;
+    display: block;
+    transition: 0.2s linear;
+}
+
+section nav ul li a:hover::after{
+    width: 100%;
+}
+
+section nav ul li a:hover{
+    color: #fac031;
+}
+
+section nav .icon i{
+    font-size: 18px;
+    color: #000;
+    margin: 0 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+section nav .icon i:hover{
+    color: #fac031;
+}
+
+nav {
+    display: none;
+    opacity: 0;
+    transition: opacity 0.5s ease, display 0s 0.5s;
+}
+
+#trigger-area:hover + nav,
+nav:hover {
+    display: flex;
+    opacity: 1;
+    transition: opacity 0.5s ease, display 0s;
+}
+
+#trigger-area {
+    height: 50px;
+    background: transparent;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1;
+}
+
+section.content {
+    padding-top: 60px; 
+}
+
+.search{
+    width: max-content;
+    display: flex;
+    padding: 14px;
+    border-radius: 20px;
+    background-color: #fac031;
+    transition: box-shadow 0.25s;
+}
+
+.search:focus-within{
+    background: #fac031;
+}
+
+.search-input{
+    font-size: 16px;
+    font-family: 'Lexend',sans-serif;
+    color: #333333;
+    margin-left: 14px;
+    outline: none;
+    border: none;
+    background: transparent;
+    width: 300px;
+}
+
+.search
+
+.search-input::placeholder,
+.search-icon {
+    color: rgba(0,0,0,0.5);
+}
+
+
+.order {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.order h1 {
+    font-size: 36px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.order h1 span {
+    color: #fac031;
+}
+
+.order_main {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.order_image img {
+    width: 300px;
+    height: auto;
+    margin-right: 20px;
+}
+
+form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+}
+
+form .input {
+    margin-bottom: 15px;
+}
+
+form .input p {
+    margin: 0;
+    font-weight: bold;
+    color: #333;
+}
+
+form .input input,
+form .input select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+form .input .error-message {
+    color: red;
+    font-size: 12px;
+    margin-top: 5px;
+    display: block;
+}
+
+.order_btn {
+    background-color: #fac031;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.order_btn:hover {
+    background-color: #9eb300;
+}
+
+#cart {
+    list-style: none;
+    
+    margin: 20px 0;
+    text-align: left;
+}
+
+#cart li {
+    background-color: #fff;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 3px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#cart li button {
+    background-color: red;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+#cart li button:hover {
+    background-color: darkred;
+}
